@@ -1,0 +1,80 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+
+    <!-- Link external CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Page Heading -->
+        <header>
+            <h1>Student Grade Calculator</h1>
+            <p>Enter your name and marks to calculate your grade.</p>
+        </header>
+
+        <!-- Grade Input Section -->
+        <section class="input-section">
+            <h2>Student Information</h2>
+
+            <form name="gradeForm" onsubmit="return checkMark()">
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name">
+
+                <label for="mark">Mark (0-100):</label>
+                <input type="text" id="mark" name="mark"
+                       placeholder="Enter your mark">
+
+                <div class="buttons">
+                    <button type="submit">Check Grade</button>
+
+                    <button type="button" onclick="randomMark()">
+                        Random Mark
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Result Section -->
+        <section class="result-section">
+            <h2>Grade Result</h2>
+
+            <p id="result"></p>
+
+            <p id="checkDate"></p>
+        </section>
+
+        <!-- Grade Table Section -->
+        <section class="table-section">
+            <h2>Grade Reference Table</h2>
+
+            <button type="button" onclick="showTable()">
+                Show Grade Table
+            </button>
+
+            <div id="tableContainer"></div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Student Grade Calculator</p>
+        </footer>
+
+    </div>
+
+    <!-- Link external JavaScript -->
+    <script src="grade.js"></script>
+
+</body>
+</html>
